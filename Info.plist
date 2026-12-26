@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleDisplayName</key><string>Memory Monitor</string>
+<key>CFBundleName</key><string>Memory Monitor</string>
+<key>CFBundleIdentifier</key><string>local.applens.monitor</string>
+<key>CFBundleExecutable</key><string>Memory Monitor</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>4</string>
+<key>LSUIElement</key><true/>
+<key>CFBundleIconFile</key><string>AppLens.icns</string>
+<key>CFBundleShortVersionString</key><string>1.0.0</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>

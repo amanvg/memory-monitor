@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Memory Monitor Setup</string>
+<key>CFBundleIdentifier</key><string>local.applens.setup</string>
+<key>CFBundleExecutable</key><string>Setup</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>1.0.0</string>
+<key>CFBundleIconFile</key><string>AppLens.icns</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSAppleEventsUsageDescription</key><string>Setup uses System Events to add Memory Monitor to your login items if selected.</string>
+</dict></plist>

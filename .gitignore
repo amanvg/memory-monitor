@@ -1,0 +1,11 @@
+.DS_Store
+*.icns
+*.iconset/
+*.app/
+*.dSYM/
+.build/
+dist/
+/checks
+/*Checks
+/AppLens
+/running-icon.png
